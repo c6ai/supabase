@@ -12,11 +12,11 @@
   },
   "dependencies": {
     "@types/dat.gui": "^0.7.12",
-    "@vercel/flags": "^2.6.0",
+    "@vercel/flags": "^3.1.1",
     "api-types": "workspace:*",
     "config": "workspace:*",
     "dat.gui": "^0.7.9",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "next-themes": "^0.3.0",
     "react-use": "^17.4.0"
   },
